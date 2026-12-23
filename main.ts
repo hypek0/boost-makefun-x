@@ -1,7 +1,7 @@
 import { copyFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
-// This entry packages four quote-post links boosting make.fun's newest posts.
+// This entry packages four quote-post links boosting the newest make.fun posts.
 // The listed posts are the entry; this program hands their addresses to the runner.
 const BOT_DIR = process.env.MAKEFUN_BOT_DIR ?? "/bot";
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
