@@ -18,6 +18,6 @@ try {
   copyPostList(BOT_DIR, OUTPUT_DIR);
 } catch (error) {
   const detail = error instanceof Error ? error.message : String(error);
-  console.error(`Failed to copy POSTS.json: ${detail}`);
+  console.error(`Could not copy POSTS.json to the output directory: ${detail}`);
   process.exit(1);
 }
