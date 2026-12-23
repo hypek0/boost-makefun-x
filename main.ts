@@ -12,6 +12,7 @@ function copyPostList(sourceDir: string, destinationDir: string): void {
 
   mkdirSync(destinationDir, { recursive: true });
   copyFileSync(source, destination);
+  console.log(`POSTS.json copied to ${destination} for the runner.`);
 }
 
 try {
