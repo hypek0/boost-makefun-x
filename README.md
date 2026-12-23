@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261222-2000/hypek0/boost-makefun-x/rank.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261222-2000/hypek0/boost-makefun-x/reward.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
 
-Four quote posts on X boosting make.fun's newest posts are listed in POSTS.json; main.ts copies the list to the output directory.
+This entry packages four quote posts from [@4ndreashl](https://x.com/4ndreashl) boosting make.fun's newest posts on X. Their links are listed in `POSTS.json` and copied to the output directory for the runner.
 
 ## Run it
 
