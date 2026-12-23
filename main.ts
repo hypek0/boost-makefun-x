@@ -1,0 +1,22 @@
+import { copyFileSync, mkdirSync } from "node:fs";
+import { join } from "node:path";
+
+// This entry packages the four prepared quote-post links for the bounty runner.
+const BOT_DIR = process.env.MAKEFUN_BOT_DIR ?? "/bot";
+const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+
+function copyPostList(sourceDir: string, destinationDir: string): void {
+  const source = join(sourceDir, "POSTS.json");
+  const destination = join(destinationDir, "POSTS.json");
+
+  mkdirSync(destinationDir, { recursive: true });
+  copyFileSync(source, destination);
+}
+
+try {
+  copyPostList(BOT_DIR, OUTPUT_DIR);
+} catch (error) {
+  const detail = error instanceof Error ? error.message : String(error);
+  console.error(`Failed to copy POSTS.json: ${detail}`);
+  process.exit(1);
+}
